@@ -68,4 +68,4 @@ Aplikacja nie korzysta z żadnych innych uprawnień.
 
 Osoba odpowiedzialna: właściciel aplikacji i konta sprzedawcy.
 
-E-mail: TU-WPISZ-NOWY-ADRES
+E-mail: singg1773@gmail.com
