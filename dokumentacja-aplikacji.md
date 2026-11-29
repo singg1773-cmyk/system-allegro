@@ -2,7 +2,7 @@
 
 Ta strona opisuje aplikację „system allegro”, która łączy się z Allegro REST API. Adres tej strony jest podawany w nagłówku User-Agent aplikacji.
 
-Stan na listopad 2026: aplikacja jest w budowie i w testach w środowisku Allegro Sandbox.
+Stan na listopad 2026: aplikacja jest w budowie. Na koncie właściciela działa na razie tylko odczyt danych. Zmiany w ofertach są testowane w środowisku Allegro Sandbox.
 
 ## 1. Opis i cel aplikacji
 
